@@ -41,7 +41,7 @@ export default function AuthorizationForm () {
         setErrors(validationResult); 
         } else {
         alert('Добро пожаловать!');
-        navigate('./MainU'); 
+        navigate('/MainU', { state: { userName: data.fullName } });
         }
     };
 
